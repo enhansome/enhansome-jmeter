@@ -15,11 +15,11 @@
             "id": 688352,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-25T21:40:00Z",
-            "open_issues": 995,
+            "last_commit": "2026-11-29T09:05:30Z",
+            "open_issues": 1000,
             "owner": "apache",
             "repo": "jmeter",
-            "stars": 9616,
+            "stars": 9617,
             "topics": [
               "java",
               "performance",
@@ -203,7 +203,7 @@
                 "open_issues": 7,
                 "owner": "metersphere",
                 "repo": "metersphere",
-                "stars": 13661,
+                "stars": 13659,
                 "topics": [
                   "api-testing",
                   "continuous-testing",
@@ -236,7 +236,7 @@
                 "open_issues": 14,
                 "owner": "serputko",
                 "repo": "performance-testing-framework",
-                "stars": 417,
+                "stars": 416,
                 "topics": [
                   "backend-load-testing",
                   "docker",
@@ -702,7 +702,7 @@
                     "open_issues": 22,
                     "owner": "kubernauts",
                     "repo": "jmeter-kubernetes",
-                    "stars": 365,
+                    "stars": 364,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:35:27.972Z"
@@ -1653,7 +1653,7 @@
                     "open_issues": 0,
                     "owner": "perfana",
                     "repo": "perfana-jmeter-timescaledb",
-                    "stars": 1,
+                    "stars": 2,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T16:35:27.972Z"
@@ -1925,11 +1925,11 @@
                 "id": 258314536,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T16:57:10Z",
-                "open_issues": 16,
+                "last_commit": "2026-11-28T17:13:59Z",
+                "open_issues": 21,
                 "owner": "Blazemeter",
                 "repo": "CorrelationRecorder",
-                "stars": 28,
+                "stars": 27,
                 "topics": []
               },
               "first_seen": "2026-08-28T16:35:27.972Z"
@@ -2122,7 +2122,7 @@
                 "id": 77133957,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-11-27T22:51:15Z",
+                "last_commit": "2026-11-29T04:27:26Z",
                 "open_issues": 3,
                 "owner": "TheJambo",
                 "repo": "awesome-testing",
@@ -2154,7 +2154,7 @@
                 "open_issues": 0,
                 "owner": "ligurio",
                 "repo": "sqa-wiki",
-                "stars": 2325,
+                "stars": 2324,
                 "topics": [
                   "courses",
                   "ebooks",
@@ -2364,7 +2364,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T12:55:00.152Z",
+    "last_updated": "2026-11-29T13:16:08.979Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources covering different aspects of JMeter usage.",
@@ -2376,7 +2376,7 @@
       "open_issues": 3,
       "owner": "aliesbelik",
       "repo": "awesome-jmeter",
-      "stars": 812,
+      "stars": 811,
       "topics": [
         "apache-jmeter",
         "awesome",
