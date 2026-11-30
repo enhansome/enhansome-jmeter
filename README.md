@@ -14,7 +14,7 @@ A curated collection of resources covering [Apache JMeter](https://jmeter.apache
 
 <!--lint ignore double-link-->
 
-This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/2552/1842) on Stack Exchange and personal JMeter-related links collection, got further inspiration from [awesome](https://github.com/sindresorhus/awesome) ⭐ 544,736 | 🐛 103 | 📅 2026-09-02 project and improved by these [amazing contributors](CONTRIBUTORS.md).
+This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/2552/1842) on Stack Exchange and personal JMeter-related links collection, got further inspiration from [awesome](https://github.com/sindresorhus/awesome) ⭐ 545,299 | 🐛 103 | 📅 2026-09-02 project and improved by these [amazing contributors](CONTRIBUTORS.md).
 
 ## Contents
 
@@ -72,7 +72,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 
 <!--lint ignore double-link-->
 
-* [GitHub Repository](https://github.com/apache/jmeter) ⭐ 9,617 | 🐛 1,000 | 🌐 Java | 📅 2026-11-29 - Apache JMeter source code repository.
+* [GitHub Repository](https://github.com/apache/jmeter) ⭐ 9,616 | 🐛 991 | 🌐 Java | 📅 2026-11-30 - Apache JMeter source code repository.
 * [Apache JMeter Project](https://jmeter.apache.org/) - Apache JMeter official website.
 * [JMeter Wiki](https://cwiki.apache.org/confluence/display/jmeter) - Apache JMeter official documentation.
 * [Issue Tracking](https://jmeter.apache.org/issues.html) - Apache JMeter issue tracking system.
@@ -130,7 +130,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 
 ### Frameworks
 
-* [MeterSphere](https://github.com/metersphere/metersphere) ⭐ 13,659 | 🐛 7 | 🌐 Java | 📅 2026-11-09 - One-stop open-source enterprise-class continuous testing platform, compatible with open-source standards such as JMeter :cn:.
+* [MeterSphere](https://github.com/metersphere/metersphere) ⭐ 13,659 | 🐛 2 | 🌐 Java | 📅 2026-11-30 - One-stop open-source enterprise-class continuous testing platform, compatible with open-source standards such as JMeter :cn:.
 * [Performance testing framework](https://github.com/serputko/performance-testing-framework) ⭐ 416 | 🐛 14 | 🌐 JavaScript | 📅 2023-12-19 - Framework both for backend load testing with Apache JMeter and frontend load testing with sitespeed.io + webpagetest private instance.
 * [JMeter Load Testing Center](https://github.com/innogames/ltc) ⭐ 203 | 🐛 16 | 🌐 Python | 📅 2026-11-05 - Online web-application/dashboard to run, monitor and analyze results of load tests using JMeter.
 * [Taurus](https://gettaurus.org/) - Automation-friendly framework for Continuous Testing.
@@ -200,7 +200,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
     * [aks\_testing\_fwk](https://github.com/petegrimsdale/aks_testing_fwk) ⭐ 37 | 🐛 1 | 🌐 Shell | 📅 2020-08-24 - AKS-based scalable JMeter test framework with Grafana reporting.
   * Amazon Web Services
     * [jmeter-ec2](https://github.com/oliverlloyd/jmeter-ec2/) ⭐ 457 | 🐛 18 | 🌐 Shell | 📅 2019-06-24 - Automates running Apache JMeter on Amazon EC2.
-    * [jmeter-ecs](https://github.com/smithmicro/jmeter-ecs) ⭐ 45 | 🐛 16 | 🌐 Shell | 📅 2022-11-22 - JMeter Docker image for distributed testing on EC2 Container Service (ECS).
+    * [jmeter-ecs](https://github.com/smithmicro/jmeter-ecs) ⭐ 44 | 🐛 16 | 🌐 Shell | 📅 2022-11-22 - JMeter Docker image for distributed testing on EC2 Container Service (ECS).
     * [gee](https://github.com/kowalcj0/gee) ⭐ 16 | 🐛 0 | 🌐 Shell | 📅 2014-01-02 - A modified version of JMeter-EC2 project.
     * [os-jmeter-aws](https://github.com/Aptimyze/os-jmeter-aws) ⭐ 1 | 🐛 0 | 🌐 Shell | 📅 2017-09-18 - Run JMeter on multiple Amazon EC2 instances, view results in ELK.
     * [Load Testing with JMeter and Amazon EC2](https://medium.com/@alttaf/load-testing-with-jmeter-and-amazon-ec2-e143a7350596)
@@ -336,7 +336,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 
 <!--lint ignore double-link-->
 
-* [Correlation Recorder Plugin](https://github.com/Blazemeter/CorrelationRecorder) ⭐ 27 | 🐛 21 | 🌐 Java | 📅 2026-11-28 - JMeter plugin that simplifies the process of recording for applications with Dynamic Variables by providing automatic correlations of variables at recording time.
+* [Correlation Recorder Plugin](https://github.com/Blazemeter/CorrelationRecorder) ⭐ 27 | 🐛 21 | 🌐 Java | 📅 2026-11-30 - JMeter plugin that simplifies the process of recording for applications with Dynamic Variables by providing automatic correlations of variables at recording time.
 * [Siebel CRM Plugin](https://github.com/Blazemeter/SiebelPlugin) ⭐ 11 | 🐛 2 | 🌐 Java | 📅 2026-01-26 - JMeter plugin to simplify the scripting of Siebel CRM applications by providing automatic correlations of variables at recording time ❄️.
 * [ULP Auto-correlator Plugin](https://ubik-ingenierie.com/blog/ubikloadpack-autocorrelator-plugin-help/) - Commercial plugin for Oracle and Vaadin-based applications from [Ubik Load Pack](#plugins).
 
@@ -469,7 +469,7 @@ This list grew up from [an occasional answer](https://sqa.stackexchange.com/a/25
 
 ### Awesome Lists
 
-* [Awesome Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,434 | 🐛 3 | 📅 2026-11-29 - A curated list of testing resources.
+* [Awesome Testing](https://github.com/TheJambo/awesome-testing) ⭐ 2,434 | 🐛 2 | 📅 2026-11-29 - A curated list of testing resources.
 * [Awesome Software Quality](https://github.com/ligurio/sqa-wiki) ⭐ 2,324 | 🐛 0 | 📅 2023-02-01 - A list of free software testing and verification resources.
 * [Awesome k6](https://github.com/grafana/awesome-k6) ⭐ 788 | 🐛 6 | 📅 2026-10-30 - Open-source, developer-centric performance monitoring and load testing solution.
 * [Awesome Locust](https://github.com/aliesbelik/awesome-locust) ⭐ 111 | 🐛 0 | 📅 2026-11-03 - Open-source scalable load testing framework written in Python.
@@ -487,4 +487,4 @@ Please take a look at the [CONTRIBUTING](CONTRIBUTING.md) guidelines first.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
