@@ -15,11 +15,11 @@
             "id": 688352,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T10:45:42Z",
-            "open_issues": 992,
+            "last_commit": "2026-12-02T18:14:01Z",
+            "open_issues": 1001,
             "owner": "apache",
             "repo": "jmeter",
-            "stars": 9620,
+            "stars": 9623,
             "topics": [
               "java",
               "performance",
@@ -1444,7 +1444,7 @@
                     "open_issues": 54,
                     "owner": "mderevyankoaqa",
                     "repo": "jmeter-influxdb2-listener-plugin",
-                    "stars": 133,
+                    "stars": 134,
                     "topics": [
                       "grafana",
                       "influxdb",
@@ -2122,11 +2122,11 @@
                 "id": 77133957,
                 "language": null,
                 "license": "CC0-1.0",
-                "last_commit": "2026-12-01T21:16:15Z",
+                "last_commit": "2026-12-02T23:15:23Z",
                 "open_issues": 2,
                 "owner": "TheJambo",
                 "repo": "awesome-testing",
-                "stars": 2435,
+                "stars": 2436,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -2364,7 +2364,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:31:08.972Z",
+    "last_updated": "2026-12-03T03:43:32.068Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of resources covering different aspects of JMeter usage.",
